@@ -31,7 +31,7 @@ Victory Zone is a sports tournament discovery and organizer-management web appli
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/victory-zone.git
+   git clone https://github.com/kuber0007/victory-zone.git
    cd victory-zone
    ```
 
@@ -44,13 +44,13 @@ Victory Zone is a sports tournament discovery and organizer-management web appli
 3. Create your local environment file:
 
    ```bash
-   cp .env.example .env
+   cp .env
    ```
 
    On Windows Command Prompt, use:
 
    ```bat
-   copy .env.example .env
+   copy .env
    ```
 
 4. Open `.env` and add your own MySQL and Cloudinary credentials.
